@@ -1,0 +1,13 @@
+name: "eu-eaa-wcag-22-compliance-scanner"
+description: "Run baseline EU EAA / WCAG 2.2 AA DOM checks (lang, zoom lock, alt, labels, overlay widget)."
+inputs:
+  domain:
+    description: "Target domain to inspect"
+    required: true
+    default: "europa.eu"
+runs:
+  using: "composite"
+  steps:
+    - name: Run eu-eaa-wcag-22-compliance-scanner CLI
+      shell: bash
+      run: python "${{ github.action_path }}/cli.py" "${{ inputs.domain }}"

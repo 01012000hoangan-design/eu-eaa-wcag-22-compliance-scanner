@@ -2,7 +2,7 @@
 
 > Zero-dep European Accessibility Act (EAA) & WCAG 2.2 AA baseline DOM accessibility scanner CLI & GitHub Action with daily-refreshed EU benchmark CSV.
 
-**Last sample refresh:** `2027-01-01` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
+**Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
 ---
 

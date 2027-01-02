@@ -1,0 +1,6 @@
+run_date,domain,organization,country,sector,wcag_risk_score,eaa_priority_tier,violations_count,images_missing_alt_count,unlabeled_form_controls_count,has_accessibility_statement,overlay_widget_detected
+2026-12-31,webspell-orange.de,Webspell-orange,DE,general_b2b,74,Critical,7,26,0,0,0
+2026-12-26,heise.de,Heise Medien,DE,Tech Media / SaaS,74,Critical,7,23,2,0,0
+2026-12-26,empik.pl,Empik,PL,Retail / E-commerce,72,Critical,6,23,3,0,0
+2026-12-30,dpd.de,DPD Deutschland,DE,Logistics,72,Critical,6,14,6,1,0
+2026-12-30,empik.com,Empik S.A.,PL,Retail / Media,68,High,6,34,2,0,0
